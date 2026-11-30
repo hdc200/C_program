@@ -1,0 +1,8 @@
+{
+  "version": "v.2611_28",
+  "file": "release/cubicle.exe.gz",
+  "size": 20323627,
+  "exeSize": 37061120,
+  "sha256": "b766ee65502642728d45b2ccdbacc75a8f58a9c852514db809eb746f806e3b98",
+  "notes": "업데이트 받는 곳을 새 저장소(hdc200/C_program)로 옮김 · 기능 변경 없음"
+}
