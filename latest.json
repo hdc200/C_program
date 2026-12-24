@@ -1,8 +1,8 @@
 {
-  "version": "v.2612_20",
+  "version": "v.2612_21",
   "file": "release/cubicle.exe.gz",
-  "size": 20361476,
-  "exeSize": 37175808,
-  "sha256": "2ea6884fbd3da8bc76a53dcbb262e8f14c61047561a99e3d365e16571b55bd7e",
-  "notes": "걸레받이 발주서를 두께별로 산출(도면 치수표 구분 칸의 12T·20T를 적요에 넣음) · 비고 3번에 두께, 4번에 두께별 개수 자동 기재"
+  "size": 20361611,
+  "exeSize": 37177344,
+  "sha256": "87fa19f3a657e66072de1ba2bf201d3e75b330714d7fe615453b51282e7e232b",
+  "notes": "발주서 ERP 등록 때 나던 서버 오류(internal server error) 수정 · 오류가 나면 ERP 품목에 없는 자재코드 안내, [작업지시서 연결 없이 등록] 버튼 추가"
 }
